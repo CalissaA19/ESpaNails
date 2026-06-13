@@ -1,0 +1,102 @@
+{
+  "theme": "light",
+  "archetype": "1_and_5_hybrid",
+  "archetype_description": "Organic & Earthy mixed with Luxury. Feminine, elegant, and warm. High contrast with Champagne Gold accents.",
+  "colors": {
+    "primary": "#D9B56D",
+    "secondary": "#F8F4EF",
+    "accent": "#D9A5A5",
+    "dark": "#1F1F1F",
+    "background": "#FCFBF9",
+    "surface": "#FFFFFF",
+    "text_primary": "#1F1F1F",
+    "text_secondary": "#5a5a5a",
+    "border_color": "#D9B56D40"
+  },
+  "typography": {
+    "headings_font": "Playfair Display",
+    "body_font": "Inter",
+    "scale": {
+      "h1": "text-5xl md:text-6xl lg:text-7xl tracking-tighter leading-none font-medium",
+      "h2": "text-4xl md:text-5xl tracking-tight leading-tight",
+      "h3": "text-2xl md:text-3xl tracking-tight",
+      "h4": "text-xl",
+      "body": "text-base md:text-lg leading-relaxed text-[#5a5a5a]",
+      "overline": "text-xs uppercase tracking-[0.2em] font-medium text-[#D9B56D]"
+    }
+  },
+  "spacing_and_layout": {
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "section_spacing": "py-20 md:py-32",
+    "grid_strategy": "Bento Grid Mode A (Tetris Grid) for Gallery and Services. Use wide gaps (gap-8 to gap-12). Leave negative space.",
+    "alignment": "Optical alignment over geometrical. Center align hero text for impact, but left-align dense content like service descriptions."
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#D9B56D] text-white hover:bg-[#c2a15f] transition-all duration-300 rounded-sm px-8 py-4 font-medium tracking-wide",
+      "secondary": "bg-transparent border border-[#D9B56D] text-[#1F1F1F] hover:bg-[#F8F4EF] transition-all duration-300 rounded-sm px-8 py-4 font-medium tracking-wide"
+    },
+    "cards": {
+      "service_card": "bg-white p-8 md:p-12 border border-[#F8F4EF] hover:border-[#D9B56D]/40 transition-colors shadow-sm hover:shadow-md rounded-sm",
+      "testimonial_card": "bg-[#F8F4EF] p-8 md:p-10 rounded-sm relative"
+    },
+    "header": "backdrop-blur-xl bg-[#FCFBF9]/80 border-b border-[#F8F4EF] sticky top-0 z-50",
+    "footer": "bg-[#1F1F1F] text-[#F8F4EF] py-20"
+  },
+  "motion_and_interactions": {
+    "hover_states": "Subtle translation (-translate-y-1) for cards. Buttons should have clear background color shifts. Gallery images should scale up slightly (scale-105) on hover within a hidden overflow container.",
+    "scroll_animations": "Staggered fade-up for service cards and gallery items. Use framer-motion with spring transitions for a premium feel."
+  },
+  "image_urls": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1554491476-74848d08ce15?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwzfHxlbGVnYW50JTIwbWFuaWN1cmVkJTIwaGFuZHN8ZW58MHx8fHwxNzgxMzgwOTgwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Elegant manicured hands on white flowing fabric. Use as Hero image or high-end accent."
+    },
+    "about_section": {
+      "url": "https://images.unsplash.com/photo-1676536162793-faa565d976d4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBuYWlsJTIwc2Fsb24lMjBpbnRlcmlvcnxlbnwwfHx8fDE3ODEzODA5ODB8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Luxurious nail polish rack and potted plant, conveying an upscale salon environment."
+    },
+    "service_acrylic": {
+      "url": "https://images.unsplash.com/photo-1679931992412-a3f2ae2691ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwyfHxnb2xkJTIwbmFpbHMlMjBlbGVnYW50fGVufDB8fHx8MTc4MTM4MDk5NXww&ixlib=rb-4.1.0&q=85",
+      "description": "Woman's hands with rings and long elegant nails."
+    },
+    "service_pedicure": {
+      "url": "https://images.unsplash.com/photo-1519419451778-14599a49ec41?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwyfHxzcGElMjBwZWRpY3VyZXxlbnwwfHx8fDE3ODEzODA5ODB8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Spa pedicure brush and foot in a basin."
+    },
+    "service_nail_art": {
+      "url": "https://images.unsplash.com/photo-1754799670312-8e7da8e40ad7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwxfHxnb2xkJTIwbmFpbHMlMjBlbGVnYW50fGVufDB8fHx8MTc4MTM4MDk5NXww&ixlib=rb-4.1.0&q=85",
+      "description": "Ornate navy and gold nails."
+    },
+    "gallery_1": {
+      "url": "https://images.unsplash.com/photo-1723647395168-d916159b78c9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBuYWlsJTIwcG9saXNofGVufDB8fHx8MTc4MTM4MDk5NXww&ixlib=rb-4.1.0&q=85",
+      "description": "Dior luxury nail polish bottles."
+    },
+    "gallery_2": {
+      "url": "https://images.unsplash.com/photo-1528743141695-51cd1e7c7b3e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwbWFuaWN1cmVkJTIwaGFuZHN8ZW58MHx8fHwxNzgxMzgwOTgwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Hands with selective focus."
+    },
+    "gallery_3": {
+      "url": "https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxzcGElMjBwZWRpY3VyZXxlbnwwfHx8fDE3ODEzODA5ODB8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Feet with flowers in water."
+    },
+    "special_offer_banner": {
+      "url": "https://images.unsplash.com/photo-1602585578130-c9076e09330d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBuYWlsJTIwcG9saXNofGVufDB8fHx8MTc4MTM4MDk5NXww&ixlib=rb-4.1.0&q=85",
+      "description": "Pink and black nail polish bottles for promotional banner background."
+    }
+  },
+  "instructions_to_main_agent": [
+    "Strictly adhere to the provided color hex codes. Do NOT invent new colors.",
+    "Use Playfair Display for all headings (H1-H4) and Inter for body text.",
+    "The Hero section must feature dual CTAs ('Book Appointment' and 'View Services') with the primary button using Champagne Gold.",
+    "Add 'data-testid' to all interactive elements (buttons, links, forms) using kebab-case and role-based naming (e.g. data-testid='book-appointment-button').",
+    "For the Testimonials section, use gold accents (stars or quotation marks) using the Champagne Gold color.",
+    "Create a masonry or bento grid for the 'Recent Transformations' gallery. Implement a hover 'View Style' overlay effect.",
+    "Include a 'Before & After' section; use side-by-side images.",
+    "The 'VIP Membership' section should feel exclusive. Use the Soft Ivory background with Charcoal text and Gold accents.",
+    "Do NOT use pure #000000 for text, use the Charcoal color #1F1F1F.",
+    "Ensure all images have an alt text and use the ones provided in the image_urls section.",
+    "Floating mobile CTA must be sticky at the bottom for mobile devices only.",
+    "Ensure the booking form uses Shadcn UI components but heavily customized to look luxurious (thin borders, ample padding)."
+  ]
+}
